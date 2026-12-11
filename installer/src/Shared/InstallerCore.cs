@@ -15,7 +15,7 @@ namespace eDonkeyEgg.Installer
         public const string DisplayName = "电驴蛋 eDonkeyEgg";
         public const string AppExeName = "eDonkeyEgg.exe";
         public const string UninstallerName = "Uninstall.exe";
-        public const string Version = "2.9.1";
+        public const string Version = "3.0.0";
         public const string Publisher = "eDonkeyEgg";
 
         private const string UninstallKey = @"SOFTWARE\Microsoft\Windows\CurrentVersion\Uninstall\eDonkeyEgg";

@@ -12,7 +12,10 @@ namespace eDonkeyEgg
         public const string Tagline = "eD2k · BT · 磁力，一个窗口";
 
         /// <summary>版本号（与 csproj 的 Version 保持一致）。</summary>
-        public const string Version = "2.9.1";
+        public const string Version = "3.0.0";
+
+        /// <summary>GitHub 仓库地址，“关于”页里的链接点击后用它打开浏览器。</summary>
+        public const string RepositoryUrl = "https://github.com/shadiao103az/eDonkeyEgg";
 
         /// <summary>“关于”页里的制作者署名。</summary>
         public const string AuthorLine = "本软件由B站UP主 沙雕幺零三（UID:1014355041）和BSOD-Winme(UID:1175873768)使用DeepSeek Harness制作";

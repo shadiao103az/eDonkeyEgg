@@ -10,9 +10,9 @@
     <ApplicationIcon>..\..\..\eDonkeyEgg\src\app.ico</ApplicationIcon>
     <Platforms>x64</Platforms>
     <PlatformTarget>x64</PlatformTarget>
-    <Version>2.9.1</Version>
-    <FileVersion>2.9.1.0</FileVersion>
-    <AssemblyVersion>2.9.1.0</AssemblyVersion>
+    <Version>3.0.0</Version>
+    <FileVersion>3.0.0.0</FileVersion>
+    <AssemblyVersion>3.0.0.0</AssemblyVersion>
     <AssemblyTitle>电驴蛋 卸载程序</AssemblyTitle>
     <Product>电驴蛋 eDonkeyEgg</Product>
     <Description>电驴蛋（eDonkeyEgg）卸载程序</Description>

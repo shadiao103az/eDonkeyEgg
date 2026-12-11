@@ -15,9 +15,9 @@ if (-not (Test-Path $dotnet)) {
     $dotnet = $dotnetCmd.Source
 }
 $distRoot = Join-Path $root "dist"
-$appDir = Join-Path $distRoot "eDonkeyEgg-2.9.1-win-x64"
-$zip = Join-Path $distRoot "eDonkeyEgg-2.9.1-win-x64.zip"
-$sourceZip = Join-Path $distRoot "eDonkeyEgg-2.9.1-source.zip"
+$appDir = Join-Path $distRoot "eDonkeyEgg-3.0.0-win-x64"
+$zip = Join-Path $distRoot "eDonkeyEgg-3.0.0-win-x64.zip"
+$sourceZip = Join-Path $distRoot "eDonkeyEgg-3.0.0-source.zip"
 
 if (-not $SourceOnly) {
     Write-Host "== 发布电驴蛋 eDonkeyEgg =="
@@ -53,7 +53,7 @@ Write-Host ""
 Write-Host "-- 打包源码 --"
 $stage = Join-Path $root "obj\source"
 if (Test-Path $stage) { Remove-Item $stage -Recurse -Force }
-$srcRoot = Join-Path $stage "eDonkeyEgg-2.0-source"
+$srcRoot = Join-Path $stage "eDonkeyEgg-3.0.0-source"
 $appSource = Join-Path $srcRoot "eDonkeyEgg"
 New-Item -ItemType Directory -Force $appSource | Out-Null
 

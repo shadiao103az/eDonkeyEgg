@@ -32,6 +32,22 @@ namespace eDonkeyEgg
             }
         }
 
+        /// <summary>点击“关于”页里的 GitHub 链接，用默认浏览器打开仓库主页。</summary>
+        private void OnAboutRepoLinkClick(object sender, RoutedEventArgs e)
+        {
+            try
+            {
+                System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo(AppInfo.RepositoryUrl)
+                {
+                    UseShellExecute = true
+                });
+            }
+            catch (Exception ex)
+            {
+                Log.Error("打开 GitHub 仓库失败", ex);
+            }
+        }
+
         /// <summary>把 README.md 粗渲染成 RichTextBlock 段落（标题、列表、表格、粗体、行内代码）。</summary>
         internal static void RenderMarkdown(RichTextBlock block, string markdown)
         {

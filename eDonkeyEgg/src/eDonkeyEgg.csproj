@@ -17,9 +17,9 @@
     <Nullable>disable</Nullable>
     <LangVersion>latest</LangVersion>
     <ApplicationIcon>app.ico</ApplicationIcon>
-    <Version>2.9.1</Version>
-    <FileVersion>2.9.1.0</FileVersion>
-    <AssemblyVersion>2.9.1.0</AssemblyVersion>
+    <Version>3.0.0</Version>
+    <FileVersion>3.0.0.0</FileVersion>
+    <AssemblyVersion>3.0.0.0</AssemblyVersion>
     <AssemblyTitle>电驴蛋 eDonkeyEgg</AssemblyTitle>
     <Product>电驴蛋 eDonkeyEgg</Product>
     <Description>eD2k / BT / 磁力下载工具</Description>

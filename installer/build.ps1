@@ -17,9 +17,9 @@ if (Test-Path $dotnet) {
     $dotnet = $dotnetCmd.Source
 }
 
-$appDist = Join-Path $workspace "eDonkeyEgg\dist\eDonkeyEgg-2.9.1-win-x64"
+$appDist = Join-Path $workspace "eDonkeyEgg\dist\eDonkeyEgg-3.0.0-win-x64"
 $outDir = Join-Path $workspace "eDonkeyEgg\dist"
-$setupExe = Join-Path $outDir "eDonkeyEgg-2.9.1-Setup.exe"
+$setupExe = Join-Path $outDir "eDonkeyEgg-3.0.0-Setup.exe"
 
 Write-Host "== 构建电驴蛋安装程序 =="
 
@@ -68,6 +68,6 @@ Write-Host ""
 Write-Host ("安装程序：" + $setupExe)
 Write-Host ("大小：" + [math]::Round((Get-Item $setupExe).Length / 1MB, 1) + " MB")
 Write-Host ""
-Write-Host "静默安装：eDonkeyEgg-2.9.1-Setup.exe /S"
-Write-Host "自定义目录：eDonkeyEgg-2.9.1-Setup.exe /S /D=C:\Program Files\eDonkeyEgg"
+Write-Host "静默安装：eDonkeyEgg-3.0.0-Setup.exe /S"
+Write-Host "自定义目录：eDonkeyEgg-3.0.0-Setup.exe /S /D=C:\Program Files\eDonkeyEgg"
 Write-Host '静默卸载："C:\Program Files\eDonkeyEgg\Uninstall.exe" /S'

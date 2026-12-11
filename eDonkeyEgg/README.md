@@ -25,7 +25,7 @@
 - **菜单**：顶部菜单栏是 文件 / 视图 / **设置** / **关于** / 帮助 —— 设置和关于直接是顶级菜单项，点一下就打开对应页面，不用再绕进“视图”。
 - **每个页面都有返回箭头**：历史记录、设置、关于页的左上角都有「‹」按钮，一键回到主界面。
 - **关闭透明效果**：设置里可以关掉窗口的云母 / 亚克力材质，改用纯色背景（菜单也跟着变纯色）；系统在“个性化 → 颜色”里关掉透明效果时，程序也会自动切纯色。
-- **关于页**：软件名、版本号、本 README 的说明文字，以及制作署名。
+- **关于页**：软件名、版本号、GitHub 仓库链接（点一下用浏览器打开），以及本 README 的说明文字和制作署名。
 
 ![三个协议混排的任务列表](screenshot-tasks.png)
 
@@ -67,19 +67,19 @@
 
 ## 使用
 
-**安装版（推荐）**：双击 `eDonkeyEgg-2.9.1-Setup.exe`，按向导安装到 `C:\Program Files\eDonkeyEgg`，自动创建开始菜单 / 桌面快捷方式，并在“程序和功能”里登记卸载项（需要管理员权限）。安装向导里的「开机自动启动」会给当前用户写入登录启动项，开机后程序直接待在托盘里继续下载，不会弹出主窗口。
+**安装版（推荐）**：双击 `eDonkeyEgg-3.0.0-Setup.exe`，按向导安装到 `C:\Program Files\eDonkeyEgg`，自动创建开始菜单 / 桌面快捷方式，并在“程序和功能”里登记卸载项（需要管理员权限）。安装向导里的「开机自动启动」会给当前用户写入登录启动项，开机后程序直接待在托盘里继续下载，不会弹出主窗口。
 
 ```powershell
 # 静默安装
-eDonkeyEgg-2.9.1-Setup.exe /S
+eDonkeyEgg-3.0.0-Setup.exe /S
 
 # 静默安装并设置开机自启动
-eDonkeyEgg-2.9.1-Setup.exe /S /autostart
+eDonkeyEgg-3.0.0-Setup.exe /S /autostart
 ```
 
 卸载：设置 → 应用 → 电驴蛋 eDonkeyEgg，或运行安装目录下的 `Uninstall.exe`。卸载不会删除配置和已下载的文件。
 
-**绿色版**：解压 `eDonkeyEgg-2.9.1-win-x64.zip`，直接运行 `eDonkeyEgg.exe`。
+**绿色版**：解压 `eDonkeyEgg-3.0.0-win-x64.zip`，直接运行 `eDonkeyEgg.exe`。
 
 1. 首次运行 Windows 会弹防火墙放行提示，建议允许（BT/eD2k 的连接质量更好）。
 2. 粘贴磁力链或 eD2k 链接后点「添加」，也可以把 `.torrent` 拖进窗口。
@@ -103,7 +103,7 @@ powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
 
 脚本会执行 `dotnet publish`（win-x64、自包含），把引擎、许可和截图一起放进
-`dist\eDonkeyEgg-2.9.1-win-x64\`，并打包成同名 zip，最后生成源码包 `eDonkeyEgg-2.9.1-source.zip`。
+`dist\eDonkeyEgg-3.0.0-win-x64\`，并打包成同名 zip，最后生成源码包 `eDonkeyEgg-3.0.0-source.zip`。
 
 安装程序单独在 `installer\` 下构建（会复用上面的发布目录）：
 
