@@ -1,0 +1,8 @@
+﻿<Window x:Class="HelloWinui.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="HelloWinui">
+  <Grid Background="Green">
+    <TextBlock Text="HELLO RENDER" FontSize="32" Foreground="Yellow" HorizontalAlignment="Center" VerticalAlignment="Center" />
+  </Grid>
+</Window>

@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <AssemblyName>eDonkeyEggHarness</AssemblyName>
+    <RootNamespace>eDonkeyEgg.Harness</RootNamespace>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="MonoTorrent" Version="1.0.17" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="..\..\src\Core\**\*.cs" LinkBase="Core" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\..\engine\**\*.*">
+      <Link>engine\%(RecursiveDir)%(Filename)%(Extension)</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+</Project>
